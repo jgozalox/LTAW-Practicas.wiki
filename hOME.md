@@ -26,6 +26,12 @@
 
 Les adjunto un link a mi [CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/)
 
+# Enlaces
+
+Ojito con este juego [(juego)](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P3/)
+
+# Equipo
+
 
 # Licencia
 
