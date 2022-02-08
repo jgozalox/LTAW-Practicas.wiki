@@ -2,7 +2,18 @@
 
 ![](https://cronicaglobal.elespanol.com/uploads/s1/42/11/19/9/bandeja-de-marisco-variado-servido-en-una-marisqueria_11_1000x528.jpeg)
 
-## Me puedes localizar en ...
+# iNDICE
+
+[Me puedes localizar en ...](#Localizacion)
+
+
+[CV](#CV)
+
+
+[Licencia](#Licencia)
+
+
+# Localizacion
 
 |         | L | M | X | J | V |
 |---------|-------|------|------|------|------|
@@ -10,10 +21,13 @@
 |  11:00 - 13:00 |   L3203   |     |     |     |   |
 |  13:00 - 15:00 |      |   L3203  |     |    |   |
 
-# Licencia
-
-![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
 # CV
 
 Les adjunto un link a mi [CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/)
+
+
+# Licencia
+
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
