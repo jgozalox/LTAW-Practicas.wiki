@@ -10,3 +10,6 @@
 |  11:00 - 13:00 |   L3203   |     |     |     |   |
 |  13:00 - 15:00 |      |   L3203  |     |    |   |
 
+# Licencia
+
+![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
