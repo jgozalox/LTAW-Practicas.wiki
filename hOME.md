@@ -9,6 +9,10 @@
 
 [CV](#CV)
 
+[Enlaces](#Enlaces)
+
+[Equipo](#Equipo)
+
 
 [Licencia](#Licencia)
 
@@ -32,6 +36,7 @@ Ojito con este juego [(juego)](https://jgozalox.github.io/2020-2021-CSAAI-Practi
 
 # Equipo
 
+PCs LAB-L3203 HP
 
 # Licencia
 
