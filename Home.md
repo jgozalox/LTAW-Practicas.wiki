@@ -1,2 +1,1 @@
-Welcome to the LTAW-Practicas wiki!
- Hola
+Bienvenido a mi wiki, sientete como en casa!
