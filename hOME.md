@@ -2,11 +2,11 @@
 
 ![](https://cronicaglobal.elespanol.com/uploads/s1/42/11/19/9/bandeja-de-marisco-variado-servido-en-una-marisqueria_11_1000x528.jpeg)
 
-## Me puedes localizar en 
+## Me puedes localizar en ...
 
 |         | L | M | X | J | V |
 |---------|-------|------|------|------|------|
 |  9:00 - 11:00 |      |     |     |     |   |
-|  11:00 - 13:00 |   X   |     |     |     |   |
-|  13:00 - 15:00 |      |   X  |     |    |   |
+|  11:00 - 13:00 |   L3203   |     |     |     |   |
+|  13:00 - 15:00 |      |   L3203  |     |    |   |
 
