@@ -1,3 +1,12 @@
 # Bienvenido a mi wiki, sientete como en casa!
 
-[](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+![](https://cronicaglobal.elespanol.com/uploads/s1/42/11/19/9/bandeja-de-marisco-variado-servido-en-una-marisqueria_11_1000x528.jpeg)
+
+## Me puedes localizar en 
+
+|         | L | M | X | J | V |
+|---------|-------|------|------|------|------|
+|  9:00 - 11:00 |      |     |     |     |   |
+|  11:00 - 13:00 |   X   |     |     |     |   |
+|  13:00 - 15:00 |      |   X  |     |    |   |
+
