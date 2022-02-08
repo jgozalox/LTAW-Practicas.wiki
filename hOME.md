@@ -13,3 +13,7 @@
 # Licencia
 
 ![](https://raw.githubusercontent.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# CV
+
+Les adjunto un link a mi [CV](https://jgozalox.github.io/2020-2021-CSAAI-Practicas/P1/)
