@@ -1,4 +1,6 @@
-## dOCUMENTACION
+# dOCUMENTACION
+
+Pagina principal
 
 * Practica 1
 
