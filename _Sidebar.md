@@ -1,4 +1,4 @@
-# dOCUMENTACION
+# DOCUMENTACION
 
 [Pagina principal](https://github.com/jgozalox/LTAW-Practicas/wiki)
 
@@ -10,4 +10,4 @@
 
 * [Practica 3](https://github.com/jgozalox/LTAW-Practicas/tree/main/P3)
 
-* [Practica 4](https://github.com/jgozalox/LTAW-Practicas/tree/main/P0)
+* [Practica 4](https://github.com/jgozalox/LTAW-Practicas/tree/main/P4)
